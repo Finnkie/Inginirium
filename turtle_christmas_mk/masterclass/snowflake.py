@@ -2,17 +2,18 @@
 
 # t = turtle.Pen()
 # t.speed(0)
+SCALE = 0.5
 
 
 def branch(t):
     t.pensize(3)
-    t.forward(50)
+    t.forward(SCALE * 50)
     t.right(50)
-    t.forward(20)
-    t.backward(20)
+    t.forward(SCALE * 20)
+    t.backward(SCALE * 20)
     t.left(100)
-    t.forward(20)
-    t.backward(20)
+    t.forward(SCALE * 20)
+    t.backward(SCALE * 20)
     t.right(50)
 
 
@@ -20,8 +21,8 @@ def flake(t):
     branch(t)
     branch(t)
     branch(t)
-    t.forward(20)
-    t.backward(170)
+    t.forward(SCALE * 20)
+    t.backward(SCALE * 170)
 
 
 def snowflake(t):
